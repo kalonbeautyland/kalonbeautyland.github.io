@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://kalonbeautyland.ir/sitemap.xml
